@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="container">
+    <h1>To Do</h1>
+
+
+    <div class="form">
+        <form onsubmit="handleFormSubmit(event)">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Name">
+            <label for="duedate">Due Date</label>
+            <input type="date" id="duedate" name="duedate">
+            <button id="addDetails" type="submit">Add</button>
+        </form>
+    </div>
+
+
+
+    <ul id="tasklist"></ul>
+
+    <!-- <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script> -->
+    <script src="index.js"></script>
+</body>
+</html>

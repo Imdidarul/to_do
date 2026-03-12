@@ -1,0 +1,34 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* height: 100vh; */
+    margin: 0;
+}
+
+.container{
+ text-align: center;   
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    gap: 10px;
+}
+
+#tasklist{
+    list-style: none;
+    margin: 20px;
+}
+
+.task{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+
+    width: 100%;
+    margin: 10px;
+    border-radius: 6px;
+}
